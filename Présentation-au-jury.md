@@ -1,4 +1,4 @@
-Gallicarte : explorez les collections numérisées sur une carte !
+# Gallicarte : explorez les collections numérisées sur une carte !
 
 ![](https://github.com/hackathonBnF/gallicarte/blob/master/visuels/gallicarte03.png)
 
