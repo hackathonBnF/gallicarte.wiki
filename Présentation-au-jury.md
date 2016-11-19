@@ -6,4 +6,10 @@
 
 ![](https://github.com/hackathonBnF/gallicarte/blob/master/visuels/gallicarte04.png)
 
+![](https://github.com/hackathonBnF/gallicarte/blob/master/visuels/gallicarte05.png)
+
+![](https://github.com/hackathonBnF/gallicarte/blob/master/visuels/gallicarte06.png)
+
+![](https://github.com/hackathonBnF/gallicarte/blob/master/visuels/gallicarte07.png)
+
 
