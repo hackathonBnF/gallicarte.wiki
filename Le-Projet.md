@@ -1,7 +1,7 @@
 # Explorez les collections numérisées sur une carte 
 >Vous allez voir du pays !
 
-![Logo Gallicarte](https://github.com/hackathonBnF/gallicarte/blob/master/visuels/logoGallicarte.png)
+![Logo Gallicarte](https://github.com/hackathonBnF/gallicarte/blob/master/visuels/gallicarte_app_icon.png)
 
 ## Première étape
 Je fais une recherche dans Gallica ; mes résultats sont affichés sous la forme d'une carte (pré-requis : ressources indexées avec un lieu)
