@@ -1,4 +1,4 @@
-![](https://github.com/hackathonBnF/gallicarte/blob/master/visuels/logoGallicarte.png)
+![](https://github.com/hackathonBnF/gallicarte/blob/master/visuels/gallicarte_app_icon.png)
 
 Liens : 
 - [Framapad](https://mensuel.framapad.org/p/hackathonBNF_geolocalisation)
