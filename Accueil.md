@@ -11,7 +11,7 @@ Liens :
 
 # Gallicarte, c'est ...
 
-une interface d'interrogation + un plug-in pour Chrome
+une interface d'interrogation + un plug-in pour Chrome + du code ouvert
 
 # Côté technique
 ![](https://github.com/hackathonBnF/gallicarte/blob/master/visuels/gallicarte_technique.jpg)
