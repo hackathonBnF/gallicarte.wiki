@@ -1,5 +1,16 @@
 ![](https://github.com/hackathonBnF/gallicarte/blob/master/visuels/gallicarte_app_icon.png)
 
+# Explorez les collections numérisées de Gallica sur une carte 
+>Vous allez voir du pays !
+
 Liens : 
+- [www.gallicarte.fr](http://www.gallicarte.fr)
+- [@gallicarte](http://www.twitter.com/gallicarte)
 - [Framapad](https://mensuel.framapad.org/p/hackathonBNF_geolocalisation)
-- Présentations au jury : [20h](https://docs.google.com/presentation/d/1p-YPJkSzmcPQOr_LSh1dCcXW3JiCPAcGAmO0svB4bq0/pub?start=false&loop=false&delayms=3000#slide=id.g19357d32fa_0_61)
+- Présentations au jury : [20h](https://docs.google.com/presentation/d/1p-YPJkSzmcPQOr_LSh1dCcXW3JiCPAcGAmO0svB4bq0/pub?start=false&loop=false&delayms=3000#slide=id.p)
+
+Gallicarte, c'est une interface d'interrogation et un plug-in pour Chrome.
+
+# Côté technique
+![](https://github.com/hackathonBnF/gallicarte/blob/master/visuels/gallicarte_technique.jpg)
+
