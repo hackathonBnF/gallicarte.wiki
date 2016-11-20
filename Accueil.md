@@ -16,3 +16,10 @@ une interface d'interrogation + un plug-in pour Chrome + du code ouvert
 # Côté technique
 ![](https://github.com/hackathonBnF/gallicarte/blob/master/visuels/gallicarte_technique.jpg)
 
+# L'équipe
+- Jean
+- [Maïwenn](https://twitter.com/bao_patrimoine)
+- [Matthieu](https://twitter.com/6E656D6F)
+- [Philippe](http://igm.univ-mlv.fr/~gambette)
+- [Romain](https://twitter.com/RomainBouye)
+- Shervin
